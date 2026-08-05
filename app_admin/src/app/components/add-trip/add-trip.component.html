@@ -1,0 +1,66 @@
+<div class="container mt-4">
+  <h2>Add New Trip</h2>
+
+  @if (message) {
+    <div class="alert" [class.alert-success]="submitted" [class.alert-danger]="!submitted" role="alert">
+      {{ message }}
+    </div>
+  }
+
+  <form #addForm="ngForm" (ngSubmit)="onSubmit()" class="mt-3">
+    <div class="mb-3">
+      <label for="code" class="form-label">Trip Code</label>
+      <input type="text" class="form-control" id="code" name="code"
+        [(ngModel)]="newTrip.code" required placeholder="e.g., GALEREEF">
+    </div>
+
+    <div class="mb-3">
+      <label for="name" class="form-label">Trip Name</label>
+      <input type="text" class="form-control" id="name" name="name"
+        [(ngModel)]="newTrip.name" required placeholder="e.g., Gale Reef">
+    </div>
+
+    <div class="mb-3">
+      <label for="length" class="form-label">Duration</label>
+      <input type="text" class="form-control" id="length" name="length"
+        [(ngModel)]="newTrip.length" required placeholder="e.g., 8 days / 7 nights">
+    </div>
+
+    <div class="mb-3">
+      <label for="start" class="form-label">Start Date</label>
+      <input type="date" class="form-control" id="start" name="start"
+        [(ngModel)]="newTrip.start" required>
+    </div>
+
+    <div class="mb-3">
+      <label for="resort" class="form-label">Resort</label>
+      <input type="text" class="form-control" id="resort" name="resort"
+        [(ngModel)]="newTrip.resort" required placeholder="e.g., Emerald Bay, 3 702-702-0032">
+    </div>
+
+    <div class="mb-3">
+      <label for="perPerson" class="form-label">Price Per Person</label>
+      <input type="text" class="form-control" id="perPerson" name="perPerson"
+        [(ngModel)]="newTrip.perPerson" required placeholder="e.g., $4,999.00">
+    </div>
+
+    <div class="mb-3">
+      <label for="image" class="form-label">Image Path</label>
+      <input type="text" class="form-control" id="image" name="image"
+        [(ngModel)]="newTrip.image" required placeholder="e.g., images/reef1.jpg">
+    </div>
+
+    <div class="mb-3">
+      <label for="description" class="form-label">Description</label>
+      <textarea class="form-control" id="description" name="description" rows="4"
+        [(ngModel)]="newTrip.description" required placeholder="Trip description..."></textarea>
+    </div>
+
+    <div class="d-flex gap-2">
+      <button type="submit" class="btn btn-primary" [disabled]="!addForm.valid || submitted">
+        Add Trip
+      </button>
+      <a routerLink="/" class="btn btn-secondary">Cancel</a>
+    </div>
+  </form>
+</div>

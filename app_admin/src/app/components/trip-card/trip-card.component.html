@@ -1,0 +1,13 @@
+<div class="card h-100">
+  <img [src]="'http://localhost:3000/' + trip.image" class="card-img-top" [alt]="trip.name">
+  <div class="card-body">
+    <h5 class="card-title">{{ trip.name }}</h5>
+    <p class="card-text"><strong>{{ trip.length }}</strong></p>
+    <p class="card-text">{{ trip.description | slice:0:100 }}...</p>
+    <p class="card-text"><small class="text-muted">{{ trip.perPerson }} per person</small></p>
+  </div>
+  <div class="card-footer d-flex justify-content-between">
+    <a [routerLink]="['/edit-trip', trip.code]" class="btn btn-primary btn-sm">Edit</a>
+    <button (click)="onDelete()" class="btn btn-danger btn-sm">Delete</button>
+  </div>
+</div>
