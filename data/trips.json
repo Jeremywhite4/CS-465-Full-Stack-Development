@@ -28,5 +28,25 @@
     "perPerson": "$3,499.00",
     "image": "images/reef3.jpg",
     "description": "Claire's REEF - Donec sed felis risus. Nulla facilisi. Donec a orci tellus, et auctor odio. Fusce ac orci nibh, quis semper arcu. Cras orci neque, euismod et accumsan ac, sagittis molestie lorem. Proin odio sapien, elementum at tempor non. Vulputate eget libero. In hac habitasse platea dictumst. Integer purus justo, egestas eu consectetur eu, cursus in tortor. Quisque nec nunc ac mi ultrices iaculis."
+  },
+  {
+    "code": "TESTPAR",
+    "name": "Test Paradise",
+    "length": "5 days / 4 nights",
+    "start": "2025-06-01T08:00:00Z",
+    "resort": "Test Resort, 1 555-000-0000",
+    "perPerson": "$2,999.00",
+    "image": "images/reef1.jpg",
+    "description": "A beautiful test trip to verify the API is working correctly."
+  },
+  {
+    "code": "JEREMY1",
+    "name": "Jeremy Trip",
+    "length": "12 days/ 11 nights",
+    "start": "2025-07-01T08:00:00Z",
+    "resort": "Moon Base Alpha, 1 555-999-9999",
+    "perPerson": "$6,000,000.00",
+    "image": "images/Moon.jpg",
+    "description": "Trip to the moon, what more could you want!"
   }
 ]

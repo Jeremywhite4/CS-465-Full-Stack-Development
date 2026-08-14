@@ -6,7 +6,7 @@
     <p class="card-text">{{ trip.description | slice:0:100 }}...</p>
     <p class="card-text"><small class="text-muted">{{ trip.perPerson }} per person</small></p>
   </div>
-  <div class="card-footer d-flex justify-content-between">
+  <div class="card-footer d-flex justify-content-between" *ngIf="isLoggedIn()">
     <a [routerLink]="['/edit-trip', trip.code]" class="btn btn-primary btn-sm">Edit</a>
     <button (click)="onDelete()" class="btn btn-danger btn-sm">Delete</button>
   </div>
